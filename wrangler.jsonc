@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "apex-header",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Static assets only. dist/.assetsignore limits this to the minified file.
+  "assets": { "directory": "./dist" }
+}
